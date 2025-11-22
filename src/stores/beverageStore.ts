@@ -130,7 +130,6 @@ export const useBeverageStore = defineStore("BeverageStore", {
           console.error("Error getting creamers:", error);
         });
     },
-    makeBeverage() {},
 
     showBeverage() {
       if (!this.currentBeverage) return;
@@ -146,6 +145,7 @@ export const useBeverageStore = defineStore("BeverageStore", {
         this.currentSyrup
       );
     },
+    makeBeverage() {},
     setUser(user: User | null) {},
   },
 });
